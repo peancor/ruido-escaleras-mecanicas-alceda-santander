@@ -9,6 +9,7 @@ Controlar expedientes, escritos, respuestas, plazos y siguientes acciones. Este 
 | Fecha | Via | Organismo | Numero de registro | Estado | Siguiente accion |
 | --- | --- | --- | --- | --- | --- |
 | 2026-05-08 | Queja/sugerencia | Vialidad - Ayuntamiento de Santander | Pendiente de incorporar | Presentada | Obtener justificante/numero de registro y esperar respuesta escrita |
+| 2026-05-09 | Instancia/queja tecnica | Ayuntamiento de Santander | 2026/45606 y 2026/45607 | Presentada por duplicado | Vigilar respuesta y, si procede, pedir acumulacion |
 
 ## Flujo recomendado
 
@@ -55,6 +56,7 @@ Por cada respuesta:
 - Confirmar area municipal responsable.
 - Localizar contrato o expediente de mantenimiento.
 - Incorporar numero de registro de la queja del 2026-05-08.
+- Vigilar respuesta a los registros 2026/45606 y 2026/45607, y pedir acumulacion si hay confusion administrativa.
 - Recopilar mas incidencias en distintas franjas horarias.
 - Preparar solicitud de informacion publica sobre mantenimiento, empresa responsable e inspecciones.
 
@@ -68,3 +70,15 @@ Por cada respuesta:
 - Medicion indicada por la persona reclamante: picos superiores a 90 dBA, no medidos con sonometro homologado.
 - Peticiones: revision tecnica urgente, medicion acustica exterior, parada provisional mientras se corrige el problema, traslado al servicio responsable y empresa mantenedora, informacion escrita sobre medidas adoptadas.
 - Numero de registro: pendiente de incorporar.
+
+### 2026-05-09 - Solicitud de inspeccion tecnica/acustica y medidas correctoras
+
+- Asunto: solicitud urgente de inspeccion, medicion exterior y medidas correctoras en las escaleras mecanicas de calle Alceda.
+- Via prevista: instancia/queja tecnica dirigida al Ayuntamiento de Santander para traslado a Medio Ambiente, Actividades Molestas, Vialidad, mantenimiento de infraestructuras urbanas y empresa mantenedora si procede.
+- Motivo: ruidos anomalos, molestos y persistentes, chirridos, rozamientos, vibraciones y sonidos mecanicos de intensidad variable.
+- Peticiones: apertura de expediente, inspeccion tecnica urgente, medicion acustica exterior sin entrada inicial en viviendas, valoracion de caracter tonal/repetitivo/impulsivo/vibratorio, verificacion de horario, informe tecnico de la empresa mantenedora, medidas provisionales y respuesta escrita.
+- Estado: presentada por duplicado; segunda version mas completa con PDF adjunto.
+- Registros: 2026/45606, presentado el 2026-05-09 a las 19:58; 2026/45607, presentado el 2026-05-09 a las 20:15.
+- Solicitudes: 91026/2026 y 91027/2026.
+- Documentos: `docs/actuaciones/2026-05-09-instancia-inspeccion-acustica-duplicada/`.
+- Siguiente accion: si hay confusion administrativa, solicitar acumulacion o tramitacion conjunta.

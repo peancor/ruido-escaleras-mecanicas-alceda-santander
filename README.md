@@ -18,6 +18,7 @@ Este repositorio empieza como documentacion viva. No contiene una web publica ni
 
 - Enfoque inicial: via administrativa.
 - Primera queja presentada a Vialidad el 2026-05-08 por ruido continuado en la escalera de bajada del tramo inferior de la calle Alceda.
+- Segunda solicitud presentada por duplicado el 2026-05-09: inspeccion tecnica/acustica y medidas correctoras por molestias acusticas en calle Alceda; la segunda version incluye PDF completo adjunto.
 - Titularidad exacta de las escaleras mecanicas Alceda: pendiente de confirmar.
 - Contrato, concesionaria o empresa de mantenimiento: pendiente de investigar.
 - Mediciones acusticas formales: pendiente de recopilar.
@@ -39,12 +40,12 @@ Este repositorio empieza como documentacion viva. No contiene una web publica ni
 
 ## Proximos pasos
 
-1. Obtener o incorporar el numero de registro de la queja presentada el 2026-05-08.
-2. Confirmar titularidad y mantenimiento de las escaleras mecanicas Alceda.
-3. Registrar incidencias durante varios dias y franjas horarias en `data/incidencias.csv`.
-4. Recopilar videos o audios cortos con fecha, hora y punto de grabacion.
-5. Preparar solicitud de informacion publica sobre contrato, mantenimiento, averias, inspecciones y mediciones acusticas.
-6. Preparar denuncia o reiteracion si no hay actuacion urgente o respuesta suficiente.
+1. Vigilar respuesta municipal a los registros 2026/45606 y 2026/45607, y valorar solicitar acumulacion si hay confusion.
+2. Obtener o incorporar el numero de registro de la queja presentada el 2026-05-08.
+3. Confirmar titularidad y mantenimiento de las escaleras mecanicas Alceda.
+4. Registrar incidencias durante varios dias y franjas horarias en `data/incidencias.csv`.
+5. Recopilar videos o audios cortos con fecha, hora y punto de grabacion.
+6. Preparar solicitud de informacion publica sobre contrato, mantenimiento, averias, inspecciones y mediciones acusticas.
 7. Registrar todo en `data/tramites.csv` y actualizar [docs/05-seguimiento.md](docs/05-seguimiento.md).
 
 ## Fuentes iniciales
