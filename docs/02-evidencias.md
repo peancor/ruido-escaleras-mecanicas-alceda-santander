@@ -56,6 +56,13 @@ Una primera reclamacion sera mas solida si incluye:
 - Peticion concreta: inspeccion, mantenimiento, medicion, reparacion y respuesta por escrito.
 - Solicitud de identificacion del area responsable y contrato de mantenimiento, si no consta.
 
+## Evidencias registradas
+
+| Fecha | Tipo | Enlaces | Observaciones |
+| --- | --- | --- | --- |
+| 2026-05-08 | Video | https://x.com/yoporsantander/status/2052763489698017396 | Aportado en queja a Vialidad; la queja menciona picos superiores a 90 dBA con medicion no homologada. |
+| 2026-05-09 | Audio/video corto | https://www.youtube.com/shorts/ZT33htZhoYM / https://x.com/yoporsantander/status/2053135337589788906 | Audio de chirridos grabado y publicado el mismo dia; pendiente de completar hora, tramo exacto y condiciones. |
+
 ## Cadena de custodia practica
 
 Para cada archivo:

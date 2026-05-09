@@ -58,6 +58,7 @@ Por cada respuesta:
 - Incorporar numero de registro de la queja del 2026-05-08.
 - Vigilar respuesta a los registros 2026/45606 y 2026/45607, y pedir acumulacion si hay confusion administrativa.
 - Recopilar mas incidencias en distintas franjas horarias.
+- Completar hora, tramo exacto y condiciones de la evidencia publicada el 2026-05-09 en YouTube Shorts y X.
 - Preparar solicitud de informacion publica sobre mantenimiento, empresa responsable e inspecciones.
 
 ## Hitos registrados
@@ -82,3 +83,9 @@ Por cada respuesta:
 - Solicitudes: 91026/2026 y 91027/2026.
 - Documentos: `docs/actuaciones/2026-05-09-instancia-inspeccion-acustica-duplicada/`.
 - Siguiente accion: si hay confusion administrativa, solicitar acumulacion o tramitacion conjunta.
+
+### 2026-05-09 - Nueva evidencia audiovisual/audio
+
+- Tipo: audio/video corto con chirridos.
+- Enlaces: https://www.youtube.com/shorts/ZT33htZhoYM y https://x.com/yoporsantander/status/2053135337589788906.
+- Estado: registrado como incidencia; pendiente de completar hora, tramo exacto y condiciones de grabacion.
