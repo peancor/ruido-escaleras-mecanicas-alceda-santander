@@ -17,10 +17,11 @@ Este repositorio empieza como documentacion viva. No contiene una web publica ni
 ## Estado del caso
 
 - Enfoque inicial: via administrativa.
+- Primera queja presentada a Vialidad el 2026-05-08 por ruido continuado en la escalera de bajada del tramo inferior de la calle Alceda.
 - Titularidad exacta de las escaleras mecanicas Alceda: pendiente de confirmar.
 - Contrato, concesionaria o empresa de mantenimiento: pendiente de investigar.
 - Mediciones acusticas formales: pendiente de recopilar.
-- Primer objetivo operativo: reunir evidencia suficiente para solicitar inspeccion, mantenimiento correctivo y respuesta municipal expresa.
+- Primer objetivo operativo: hacer seguimiento de la queja presentada, completar evidencias y preparar solicitud de informacion sobre titularidad/mantenimiento.
 
 ## Estructura
 
@@ -32,17 +33,18 @@ Este repositorio empieza como documentacion viva. No contiene una web publica ni
 - [docs/04-modelos-escritos.md](docs/04-modelos-escritos.md): borradores reutilizables.
 - [docs/05-seguimiento.md](docs/05-seguimiento.md): control de expedientes y plazos.
 - [docs/06-escalado.md](docs/06-escalado.md): escalado externo, transparencia y movilizacion.
+- [docs/07-actuaciones-presentadas.md](docs/07-actuaciones-presentadas.md): quejas, escritos y actuaciones ya realizadas.
 - [data/incidencias.csv](data/incidencias.csv): plantilla de incidencias.
 - [data/tramites.csv](data/tramites.csv): plantilla de tramites.
 
 ## Proximos pasos
 
-1. Confirmar titularidad y mantenimiento de las escaleras mecanicas Alceda.
-2. Registrar incidencias durante varios dias y franjas horarias en `data/incidencias.csv`.
-3. Recopilar videos o audios cortos con fecha, hora y punto de grabacion.
-4. Presentar una primera queja o sugerencia municipal si se enfoca como mal funcionamiento de servicio municipal.
-5. Presentar denuncia municipal si se formula como posible infraccion de normativa local o actividad/instalacion molesta.
-6. Solicitar informacion publica sobre contrato, mantenimiento, averias, inspecciones y mediciones acusticas.
+1. Obtener o incorporar el numero de registro de la queja presentada el 2026-05-08.
+2. Confirmar titularidad y mantenimiento de las escaleras mecanicas Alceda.
+3. Registrar incidencias durante varios dias y franjas horarias en `data/incidencias.csv`.
+4. Recopilar videos o audios cortos con fecha, hora y punto de grabacion.
+5. Preparar solicitud de informacion publica sobre contrato, mantenimiento, averias, inspecciones y mediciones acusticas.
+6. Preparar denuncia o reiteracion si no hay actuacion urgente o respuesta suficiente.
 7. Registrar todo en `data/tramites.csv` y actualizar [docs/05-seguimiento.md](docs/05-seguimiento.md).
 
 ## Fuentes iniciales

@@ -8,17 +8,16 @@ Controlar expedientes, escritos, respuestas, plazos y siguientes acciones. Este 
 
 | Fecha | Via | Organismo | Numero de registro | Estado | Siguiente accion |
 | --- | --- | --- | --- | --- | --- |
-| Pendiente | Pendiente | Ayuntamiento de Santander | Pendiente | No iniciado | Recopilar evidencia inicial |
+| 2026-05-08 | Queja/sugerencia | Vialidad - Ayuntamiento de Santander | Pendiente de incorporar | Presentada | Obtener justificante/numero de registro y esperar respuesta escrita |
 
 ## Flujo recomendado
 
-1. Registrar incidencias en [data/incidencias.csv](../data/incidencias.csv).
-2. Contactar con Servicio de Atencion Ciudadana y pedir orientacion/area competente.
-3. Presentar queja/sugerencia o denuncia, segun el enfoque.
-4. Solicitar informacion publica sobre titularidad y mantenimiento.
-5. Registrar justificantes y plazos.
-6. Revisar respuesta municipal.
-7. Decidir si procede reiteracion, Comision de Sugerencias y Reclamaciones, Defensor del Pueblo, transparencia o movilizacion.
+1. Completar datos de la queja ya presentada: numero de registro, justificante y canal exacto.
+2. Registrar nuevas incidencias en [data/incidencias.csv](../data/incidencias.csv).
+3. Solicitar informacion publica sobre titularidad y mantenimiento.
+4. Registrar justificantes y plazos.
+5. Revisar respuesta municipal.
+6. Decidir si procede denuncia, reiteracion, Comision de Sugerencias y Reclamaciones, Defensor del Pueblo, transparencia o movilizacion.
 
 ## Plazos a vigilar
 
@@ -55,5 +54,17 @@ Por cada respuesta:
 - Confirmar titularidad.
 - Confirmar area municipal responsable.
 - Localizar contrato o expediente de mantenimiento.
-- Recopilar primera tanda de incidencias.
-- Preparar primer escrito adaptado.
+- Incorporar numero de registro de la queja del 2026-05-08.
+- Recopilar mas incidencias en distintas franjas horarias.
+- Preparar solicitud de informacion publica sobre mantenimiento, empresa responsable e inspecciones.
+
+## Hitos registrados
+
+### 2026-05-08 - Queja a Vialidad
+
+- Asunto: Presentacion de quejas y/o sugerencias.
+- Motivo: ruido continuado en la escalera de bajada del tramo inferior de la calle Alceda.
+- Evidencia indicada: video en X, https://x.com/yoporsantander/status/2052763489698017396.
+- Medicion indicada por la persona reclamante: picos superiores a 90 dBA, no medidos con sonometro homologado.
+- Peticiones: revision tecnica urgente, medicion acustica exterior, parada provisional mientras se corrige el problema, traslado al servicio responsable y empresa mantenedora, informacion escrita sobre medidas adoptadas.
+- Numero de registro: pendiente de incorporar.
